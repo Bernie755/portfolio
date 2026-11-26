@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CyberQuest: the 2026 Cyber-Security Hackathon. Register to join the ethical hacking challenges.">
-    <title>Cyber-Security Hackathon 2026 | Home</title>
+    <meta name="description" content="Computing portfolio of Bernard Cristian Hoeger Jerez — BSc Computing student at the University of Dundee.">
+    <title>Bernard Cristian Hoeger Jerez | Computing Portfolio</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/portfolio-theme.css">
 </head>
 <body>
     <a class="skip-link" href="#content-area">Skip to main content</a>
 
     <header>
-        <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-glass">
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-portfolio">
             <div class="container">
-                <a class="navbar-brand fw-bold" href="index.html"><span class="brand-accent">CYBER</span>QUEST</a>
+                <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">BCHJ</span>.PORTFOLIO</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
@@ -25,10 +25,10 @@
                             <a class="nav-link active" aria-current="page" href="index.html">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
+                            <a class="nav-link" href="portfolio.html">Projects &amp; Skills</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="portfolio.html">Challenges</a>
+                            <a class="nav-link" href="about.html">About &amp; CV</a>
                         </li>
                     </ul>
                 </div>
@@ -36,41 +36,67 @@
         </nav>
     </header>
 
-    <main id="content-area">
-        <section class="hero container">
-            <h1 class="hero-title mb-3">CYBER-SECURITY 2026</h1>
-            <p class="lead hero-tagline mb-4">Join the elite ethical hackers.</p>
-            <img src="assets/img/Computer.jpg" alt="High-tech cyberpunk computer setup" class="hero-img mb-4">
-            <div class="col-12 col-sm-auto">
-                <button class="btn btn-lg btn-cyber btn-cyber-cta shadow-lg" data-bs-toggle="modal" data-bs-target="#regModal">REGISTER NOW</button>
+    <main id="content-area" class="container py-5">
+        <section class="hero-card mb-5">
+            <p class="role-kicker mb-2">BSc (Hons) Computing &middot; University of Dundee &middot; Year 2 (Expected Grad: 2029)</p>
+            <h1 class="hero-title mb-3">Bernard Cristian Hoeger Jerez</h1>
+            <p class="hero-tagline mb-4" style="max-width: 760px;">
+                Aspiring Junior Software Engineer focused on building reliable applications, collaborating in team
+                software projects, and troubleshooting code and data with clear communication.
+            </p>
+            <p class="text-muted-custom mb-4" style="max-width: 780px;">
+                My work spans object-oriented Java data structures, responsive web pages, team AI and predictive
+                modelling, and hands-on hardware builds. This portfolio is tailored toward entry-level software
+                engineering roles such as Junior Software Engineer at DC Thomson (FindMyPast) in Dundee.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+                <a href="cv.pdf" class="btn btn-lg btn-portfolio-primary" download>
+                    <i class="fas fa-file-pdf me-2" aria-hidden="true"></i>Download Two-Page CV (PDF)
+                </a>
+                <a href="portfolio.html" class="btn btn-lg btn-outline-secondary">
+                    Explore Projects &amp; Skills
+                </a>
+                <a href="https://github.com/Bernie755" class="btn btn-lg btn-outline-secondary" target="_blank" rel="noopener">
+                    <i class="fab fa-github me-2" aria-hidden="true"></i>GitHub Profile
+                </a>
             </div>
         </section>
 
-        <div class="modal fade modal-cyber" id="regModal" tabindex="-1" aria-labelledby="regModalLabel" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h2 class="modal-title h4" id="regModalLabel">Hackathon Registration</h2>
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body p-4">
-                        <form action="#" method="get">
-                            <div class="mb-3">
-                                <label for="userName" class="form-label">Full Name</label>
-                                <input type="text" class="form-control" id="userName" name="userName" placeholder="Enter your full name" required>
-                            </div>
-                            <div class="d-grid">
-                                <button type="submit" class="btn btn-cyber">Submit Application</button>
-                            </div>
-                        </form>
-                    </div>
+        <section class="row g-4">
+            <div class="col-12 col-md-4">
+                <div class="panel-card p-4 h-100">
+                    <h2 class="h5 fw-bold mb-2">Software &amp; Web Engineering</h2>
+                    <p class="text-muted-custom mb-0">
+                        Built a Java RPN calculator with a custom linked-list stack and deployed a hackathon website via GitHub Pages.
+                    </p>
                 </div>
             </div>
-        </div>
+            <div class="col-12 col-md-4">
+                <div class="panel-card p-4 h-100">
+                    <h2 class="h5 fw-bold mb-2">Teamwork &amp; Technical Writing</h2>
+                    <p class="text-muted-custom mb-0">
+                        Troubleshot a house price predictor, wrote the explanatory technical report, and contributed to shared team code.
+                    </p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="panel-card p-4 h-100">
+                    <h2 class="h5 fw-bold mb-2">Role Alignment</h2>
+                    <p class="text-muted-custom mb-0">
+                        Prepared for collaborative, quality-focused software engineering teams such as DC Thomson (FindMyPast).
+                    </p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer text-center py-4 mt-5">
-        <p class="mb-0">&copy; 2026 Hackathon Assessment</p>
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Bernard Cristian Hoeger Jerez &middot; CS21001 Portfolio</p>
+            <p class="small mb-0" style="color: #cbd5e1;">
+                AI Usage Note: Generative AI was used to assist with drafting, structuring, and styling this portfolio, reviewed and verified by the author.
+            </p>
+        </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

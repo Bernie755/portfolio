@@ -1,0 +1,146 @@
+/* Portfolio Theme: Warm Slate & Emerald Engineering Palette (Distinct from CyberQuest Hackathon) */
+:root {
+    --bg-main: #f4f6f8;
+    --bg-surface: #ffffff;
+    --bg-tint: #eef2f6;
+    --ink-primary: #14213d;
+    --ink-secondary: #475569;
+    --accent-primary: #0f766e;
+    --accent-hover: #115e59;
+    --accent-soft: #ccfbf1;
+    --border-subtle: #d8e1ea;
+    --nav-bg: #132238;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--ink-primary);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    margin: 0;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--accent-primary);
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    z-index: 2000;
+    font-weight: 600;
+}
+
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+}
+
+.navbar-portfolio {
+    background-color: var(--nav-bg);
+    border-bottom: 3px solid var(--accent-primary);
+}
+
+.brand-mark {
+    color: #5eead4;
+}
+
+.hero-card {
+    background: linear-gradient(135deg, #ffffff 0%, #eef6f5 100%);
+    border: 1px solid var(--border-subtle);
+    border-left: 5px solid var(--accent-primary);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 6px 20px rgba(19, 34, 56, 0.06);
+}
+
+.role-kicker {
+    color: var(--accent-primary);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    color: var(--ink-primary);
+    font-weight: 800;
+    font-size: clamp(1.9rem, 4vw, 2.75rem);
+    line-height: 1.15;
+}
+
+.hero-tagline {
+    color: var(--ink-secondary);
+    font-size: 1.15rem;
+}
+
+.btn-portfolio-primary {
+    background-color: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-portfolio-primary:hover,
+.btn-portfolio-primary:focus {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: #ffffff;
+}
+
+.section-heading {
+    color: var(--ink-primary);
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    background-color: var(--accent-primary);
+    margin-top: 0.45rem;
+    border-radius: 2px;
+}
+
+.panel-card,
+.project-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(19, 34, 56, 0.04);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-primary);
+    box-shadow: 0 10px 24px rgba(19, 34, 56, 0.08);
+}
+
+.tech-pill {
+    display: inline-block;
+    background-color: var(--accent-soft);
+    color: var(--accent-hover);
+    font-weight: 600;
+    font-size: 0.78rem;
+    padding: 0.22rem 0.6rem;
+    border-radius: 999px;
+    margin: 0 0.35rem 0.4rem 0;
+}
+
+.text-muted-custom {
+    color: var(--ink-secondary);
+}
+
+.site-footer {
+    background-color: var(--nav-bg);
+    color: #e2e8f0;
+    border-top: 3px solid var(--accent-primary);
+}
